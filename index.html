@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DMTv · music videos from DBusk radio</title>
+<meta name="description" content="DMTv shows the music videos airing on DecentBusking's community radio. Drop it into any page.">
+<meta property="og:title" content="DMTv · music videos from DBusk radio">
+<meta property="og:description" content="Music videos from DecentBusking's community radio, on any page.">
+<meta property="og:image" content="https://a-decent-agency.github.io/DMTv/assets/social-preview.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='7' width='26' height='18' rx='4' fill='%230c0a14' stroke='%237ef0e6' stroke-width='2'/%3E%3Cpath d='M13 12l7 4-7 4z' fill='%23ffd34d'/%3E%3C/svg%3E">
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;color:#f4efe6;font:15px/1.5 system-ui,sans-serif;
+    background:radial-gradient(1200px 600px at 20% -10%,#3b1f5e 0,transparent 60%),radial-gradient(900px 500px at 110% 110%,#0f4a4a 0,transparent 60%),#07060c}
+  main{max-width:1180px;margin:auto;padding:36px 28px;display:grid;grid-template-columns:minmax(0,1.7fr) minmax(260px,1fr);gap:36px;align-items:center}
+  h1{font:900 64px/1 Georgia,serif;margin:0 0 6px;letter-spacing:.03em;background:linear-gradient(90deg,#ffd34d,#ff6fb5,#7ef0e6);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .ens{font-size:13px;letter-spacing:.18em;color:#7ef0e6;text-transform:uppercase}
+  p{opacity:.85}
+  a{color:#ffd34d}
+  #tv{--dmtv-max-width:100%}
+  #tv::part(panel){box-shadow:0 0 0 6px #1b1530,0 0 60px #7ef0e644}
+  #tv::part(play){letter-spacing:.04em}
+  .links{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+  .links a{padding:7px 14px;border:1px solid #ffd34d66;border-radius:999px;text-decoration:none}
+  code{background:#ffffff14;padding:2px 6px;border-radius:6px;font-size:13px}
+  svg.antenna{display:block;margin:0 auto -6px;width:120px}
+  @media(max-width:860px){main{grid-template-columns:1fr}h1{font-size:48px}}
+</style>
+</head>
+<body>
+<main>
+  <section>
+    <svg class="antenna" viewBox="0 0 120 40" aria-hidden="true"><path d="M60 38L30 4M60 38L92 6" stroke="#7ef0e6" stroke-width="3" stroke-linecap="round"/><circle cx="30" cy="4" r="3" fill="#ffd34d"/><circle cx="92" cy="6" r="3" fill="#ff6fb5"/></svg>
+    <div id="tv"></div>
+  </section>
+  <section>
+    <div class="ens">dmtv.decentagency.eth</div>
+    <h1>DMTv</h1>
+    <p>Music videos from <a href="https://thejollylama.github.io/DecentBusking/">DecentBusking</a>'s community radio. When a busker's video airs, DMTv shows it in sync with everyone else tuned in. Between videos, it plays the radio.</p>
+    <p>Sound stays off until you press Play. Drop it into any page with <code>mount(element)</code>.</p>
+    <div class="links">
+      <a href="https://github.com/A-Decent-Agency/DMTv">Source code</a>
+      <a href="widget.html">Minimal embed</a>
+      <a href="https://thejollylama.github.io/DecentBusking/">DecentBusking</a>
+    </div>
+  </section>
+</main>
+<script type="module">
+  import { mount } from './widget.js';
+  const tv = mount(document.getElementById('tv'));
+  addEventListener('pagehide', () => tv.destroy());
+</script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "name": "@decent-agency/dmtv",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "verify": "node scripts/verify-upstream.mjs"
+  }
+}

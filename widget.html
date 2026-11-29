@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DMTv embed</title>
+<meta property="og:title" content="DMTv embed">
+<meta property="og:image" content="https://a-decent-agency.github.io/DMTv/assets/social-preview.jpg">
+<style>body{margin:0;padding:12px;background:#07060c}</style>
+</head>
+<body>
+<div id="dmtv"></div>
+<script type="module">
+  import { mount } from './widget.js';
+  const params = new URLSearchParams(location.search);
+  const tv = mount(document.getElementById('dmtv'), { workerUrl: params.get('worker') || undefined });
+  addEventListener('pagehide', () => tv.destroy());
+</script>
+</body>
+</html>

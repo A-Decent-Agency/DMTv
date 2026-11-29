@@ -1,0 +1,20 @@
+{
+  "repository": "https://github.com/TheJollyLaMa/DecentBusking",
+  "freezeCommit": "6dab35590bb6b0e800ec8b41a6c185dbb8d3e3a8",
+  "branch": "main",
+  "status": "Public radio video sync and dependency-free radio client, live on DecentBusking main",
+  "files": [
+    "js/public-radio-video.mjs",
+    "js/radio-client.mjs",
+    "LICENSE",
+    "NOTICE",
+    "LICENSES/CC-BY-4.0.txt"
+  ],
+  "sha256": {
+    "js/public-radio-video.mjs": "115696c16c94bedbcfa9517a256336f63edb0e1938f755b35872c6853c6067da",
+    "js/radio-client.mjs": "c1d9491705fb90952aa6f8edc1f4a159277d3a50f04d141af391a5d481aa6368",
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "NOTICE": "7dec9669e4813e1b9c90292207da39fa9098a847314b950bd2d2a49acf5ad4c0",
+    "LICENSES/CC-BY-4.0.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+  }
+}
