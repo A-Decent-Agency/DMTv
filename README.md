@@ -4,14 +4,14 @@
 
 When a busker's music video airs on [DBusk radio](https://thejollylama.github.io/DecentBusking/), DMTv shows it in sync with everyone else tuned in. Between videos, it plays the radio's audio with a now-playing card. Sound stays off until the listener presses **Play**.
 
-Live demo: https://a-decent-agency.github.io/DMTv/ · Minimal embed: [widget.html](widget.html)
+Live demo: https://decentagency.space/DMTv/ · Minimal embed: [widget.html](widget.html)
 
 ## Embed
 
 ```html
 <div id="dmtv"></div>
 <script type="module">
-  import { mount } from 'https://a-decent-agency.github.io/DMTv/widget.js';
+  import { mount } from 'https://decentagency.space/DMTv/widget.js';
   const tv = mount(document.getElementById('dmtv'));
   // tv.destroy() stops media and removes the player
 </script>
